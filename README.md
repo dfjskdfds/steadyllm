@@ -4,13 +4,12 @@ Call Anthropic or OpenAI with automatic retries and optional Pydantic validation
 
 ## Install
 
-Use Python 3.10 or newer. From the project root run:
+Use Python 3.10 or newer.
 
 ```sh
-python -m pip install .
+python -m pip install git+https://github.com/blazze-dev/steadyllm
 ```
 
-After publication, install with `python -m pip install steadyllm`.
 Set `ANTHROPIC_API_KEY` or `OPENAI_API_KEY` in your environment for the provider you use.
 For example, in PowerShell 7, run `$env:ANTHROPIC_API_KEY = Read-Host -MaskInput`.
 Keep keys out of source control. The examples make billable API calls.
